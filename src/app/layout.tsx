@@ -21,6 +21,7 @@ const barlow = Barlow({
 const fraunces = Fraunces({
   variable: "--font-fraunces",
   weight: ["400", "500", "600", "700", "800", "900"],
+  subsets: ["latin"],
 });
 
 export const metadata: Metadata = {
